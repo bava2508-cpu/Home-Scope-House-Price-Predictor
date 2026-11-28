@@ -51,6 +51,7 @@
 
     <script>
         var loginForm = document.getElementById("loginForm");
+        localStorage.removeItem("housePredictorLoggedIn");
 
         loginForm.addEventListener("submit", function(event) {
             event.preventDefault();
